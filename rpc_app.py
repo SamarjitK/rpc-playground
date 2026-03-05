@@ -35,8 +35,6 @@ def run_worker(rank, world_size):
         result = remote_model.rpc_sync().forward(torch.tensor(10))
         print("Result from remote:", result)
 
-        # rpc.rpc_sync("worker0",shut_down, args=(0,))
-
     shut_down(rank)
 
 
